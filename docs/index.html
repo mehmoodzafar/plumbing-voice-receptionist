@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice receptionist for a plumbing and HVAC company, demo</title>
+<meta name="description" content="Listen to a night call: a pipe bursts, the receptionist answers, alerts the on-call technician and books the job. Self-made demo with a sample company.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314243b'/%3E%3Cpath d='M5 11h11v10h11' fill='none' stroke='%23ff8463' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="notice"><strong>Self-made demo, not client work.</strong> Pipwell is a sample company. No real phone line is connected. Replies come from written rules, not from an AI model.</p>
+<main>
+  <section class="stage" aria-label="Recorded sample calls">
+    <header class="intro">
+      <h1>9:40 PM. A pipe bursts. The call gets answered.</h1>
+      <p>This voice receptionist picks up for a plumbing and HVAC company, day or night. It books the job, wakes the on-call technician when it can't wait, and hands over to a person when the caller asks.</p>
+      <button id="play" class="big" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Play a night call</span></button>
+      <div class="picks" role="group" aria-label="Choose a call" id="picks"></div>
+      <p class="fine" id="voicenote"></p>
+    </header>
+
+    <div class="call" id="call" data-time="night">
+      <div class="callbar"><span class="clock" id="clock">9:40 PM</span><span id="status" role="status">Loading the call</span>
+        <span class="ctl"><button id="pause" type="button" disabled>Pause</button><button id="stop" type="button" disabled>Stop</button></span></div>
+      <div class="pipe" id="pipe" aria-hidden="true"></div>
+      <div class="key" aria-hidden="true"><span class="hot">Caller</span><span class="cold">Receptionist</span><span id="time"></span></div>
+      <div id="log" class="log" tabindex="0" role="region" aria-label="Call transcript"></div>
+    </div>
+
+    <article class="ticket" id="ticket" aria-label="Job ticket"></article>
+  </section>
+
+  <section class="try" aria-labelledby="try-h">
+    <div class="tryhead">
+      <h2 id="try-h">Now you be the caller</h2>
+      <p>Type anything a customer might say. This part is text only, and it runs the same call rules as the recordings.</p>
+      <div class="when" role="group" aria-label="Time of your call"><span>Time of your call</span><button type="button" data-when="night" aria-pressed="true">9:40 PM</button><button type="button" data-when="day" aria-pressed="false">10:15 AM</button></div>
+      <p class="tip">Start with one of these:</p>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="call live" id="live" data-time="night">
+      <div class="callbar"><span class="clock" id="clock2">9:40 PM</span><span id="status2" role="status">Your turn</span><span class="ctl"><button id="again" type="button">Start over</button></span></div>
+      <div id="log2" class="log" tabindex="0" role="log" aria-label="Your call"></div>
+      <form id="form"><label for="words" class="sr">What the caller says</label><input id="words" autocomplete="off" maxlength="300" placeholder="Type as the caller" enterkeyhint="send"><button type="submit">Say it</button></form>
+    </div>
+    <article class="ticket" id="ticket2" aria-label="Your job ticket"></article>
+  </section>
+
+  <section class="facts">
+    <div>
+      <h2>What it will not do</h2>
+      <ul>
+        <li>Save a job before it has read the details back and heard "yes".</li>
+        <li>Guess a price. Three prices are on file. For the rest it says a person will tell you.</li>
+        <li>Keep a caller who wants a person. It transfers at once, at any point in the call.</li>
+        <li>Book a gas smell like a normal job. The safety line comes first, then the on-call technician.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What was tested</h2>
+      <p id="tests"></p>
+      <p>The tests are typed calls written by the builder. No real caller, accent or noisy line was tested. The transfer, the alert and the diary are simulated on this page, and the safety wording needs your approval before any live use.</p>
+    </div>
+  </section>
+</main>
+<footer>Self-made demo with a sample company and sample data.</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

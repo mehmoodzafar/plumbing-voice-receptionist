@@ -1,0 +1,230 @@
+{
+ "night-burst": [
+  {
+   "who": "agent",
+   "text": "Pipwell Plumbing and Air, this is Robin, the automated assistant. How can I help?",
+   "file": "night-burst-01.mp3",
+   "ms": 4895
+  },
+  {
+   "who": "caller",
+   "text": "Hi, a pipe just burst under my kitchen sink and there's water everywhere!",
+   "file": "night-burst-02.mp3",
+   "ms": 4596
+  },
+  {
+   "who": "agent",
+   "text": "Okay, first things first. If you can reach it safely, turn off the main water valve. Stay away from any water near outlets. I'm alerting Luis, our on-call technician, right now. What's the street address?",
+   "file": "night-burst-03.mp3",
+   "ms": 12383
+  },
+  {
+   "who": "caller",
+   "text": "Okay, okay, it's off. I'm at 418 Larch Street.",
+   "file": "night-burst-04.mp3",
+   "ms": 3913
+  },
+  {
+   "who": "agent",
+   "text": "And your name?",
+   "file": "night-burst-05.mp3",
+   "ms": 1055
+  },
+  {
+   "who": "caller",
+   "text": "Dana Whitfield.",
+   "file": "night-burst-06.mp3",
+   "ms": 1417
+  },
+  {
+   "who": "agent",
+   "text": "Thanks, Dana. What's the best phone number for you?",
+   "file": "night-burst-07.mp3",
+   "ms": 2697
+  },
+  {
+   "who": "caller",
+   "text": "202 555 0143.",
+   "file": "night-burst-08.mp3",
+   "ms": 3337
+  },
+  {
+   "who": "agent",
+   "text": "Luis can be there tonight, 10 to 11 PM. Shall I book that?",
+   "file": "night-burst-09.mp3",
+   "ms": 3935
+  },
+  {
+   "who": "caller",
+   "text": "Yes, please.",
+   "file": "night-burst-10.mp3",
+   "ms": 1225
+  },
+  {
+   "who": "agent",
+   "text": "Let me read that back. Burst pipe at 418 Larch Street. Luis comes tonight, 10 to 11 PM. The name is Dana Whitfield. The phone number is 2 0 2, 5 5 5, 0 1 4 3. Is that right?",
+   "file": "night-burst-11.mp3",
+   "ms": 13876
+  },
+  {
+   "who": "caller",
+   "text": "Yes, that's right.",
+   "file": "night-burst-12.mp3",
+   "ms": 1353
+  },
+  {
+   "who": "agent",
+   "text": "You're booked, tonight, 10 to 11 PM. Your job number is J 4 0 1. Luis has all of this already. Anything else?",
+   "file": "night-burst-13.mp3",
+   "ms": 7540
+  },
+  {
+   "who": "caller",
+   "text": "No, that's all. Thank you.",
+   "file": "night-burst-14.mp3",
+   "ms": 1801
+  },
+  {
+   "who": "agent",
+   "text": "Thanks for calling Pipwell Plumbing and Air. Goodbye.",
+   "file": "night-burst-15.mp3",
+   "ms": 2996
+  }
+ ],
+ "tune-up": [
+  {
+   "who": "agent",
+   "text": "Pipwell Plumbing and Air, this is Robin, the automated assistant. How can I help?",
+   "file": "tune-up-01.mp3",
+   "ms": 4895
+  },
+  {
+   "who": "caller",
+   "text": "Hi, I'd like to get my AC tuned up before summer. How much is that?",
+   "file": "tune-up-02.mp3",
+   "ms": 4105
+  },
+  {
+   "who": "agent",
+   "text": "A tune-up is 129 dollars, for heating or cooling. The next openings are Wednesday, April 21, 8 to 10 AM, or Thursday, April 22, 10 AM to noon. Which suits you?",
+   "file": "tune-up-03.mp3",
+   "ms": 13172
+  },
+  {
+   "who": "caller",
+   "text": "The first one works.",
+   "file": "tune-up-04.mp3",
+   "ms": 1545
+  },
+  {
+   "who": "agent",
+   "text": "What's the street address?",
+   "file": "tune-up-05.mp3",
+   "ms": 1439
+  },
+  {
+   "who": "caller",
+   "text": "27 Birch Hill Road, in Milbrook.",
+   "file": "tune-up-06.mp3",
+   "ms": 2484
+  },
+  {
+   "who": "agent",
+   "text": "And your name?",
+   "file": "tune-up-07.mp3",
+   "ms": 1055
+  },
+  {
+   "who": "caller",
+   "text": "Marcus Lee.",
+   "file": "tune-up-08.mp3",
+   "ms": 1247
+  },
+  {
+   "who": "agent",
+   "text": "Thanks, Marcus. What's the best phone number for you?",
+   "file": "tune-up-09.mp3",
+   "ms": 2847
+  },
+  {
+   "who": "caller",
+   "text": "202 555 0119.",
+   "file": "tune-up-10.mp3",
+   "ms": 2932
+  },
+  {
+   "who": "agent",
+   "text": "Let me read that back. AC tune-up at 27 Birch Hill Road, Milbrook. A technician comes tomorrow, April 21, 8 to 10 AM. The name is Marcus Lee. The phone number is 2 0 2, 5 5 5, 0 1 1 9. Is that right?",
+   "file": "tune-up-11.mp3",
+   "ms": 15732
+  },
+  {
+   "who": "caller",
+   "text": "Yes.",
+   "file": "tune-up-12.mp3",
+   "ms": 969
+  },
+  {
+   "who": "agent",
+   "text": "You're booked, tomorrow, April 21, 8 to 10 AM. Your job number is J 4 0 1. Anything else?",
+   "file": "tune-up-13.mp3",
+   "ms": 6793
+  },
+  {
+   "who": "caller",
+   "text": "That's everything, thanks.",
+   "file": "tune-up-14.mp3",
+   "ms": 1631
+  },
+  {
+   "who": "agent",
+   "text": "Thanks for calling Pipwell Plumbing and Air. Goodbye.",
+   "file": "tune-up-15.mp3",
+   "ms": 2996
+  }
+ ],
+ "person": [
+  {
+   "who": "agent",
+   "text": "Pipwell Plumbing and Air, this is Robin, the automated assistant. How can I help?",
+   "file": "person-01.mp3",
+   "ms": 4895
+  },
+  {
+   "who": "caller",
+   "text": "Hi. My water heater is about fifteen years old. How much would you charge to replace it?",
+   "file": "person-02.mp3",
+   "ms": 5236
+  },
+  {
+   "who": "agent",
+   "text": "I don't have that price, so I won't guess. A person will tell you. Shall I put you through to a person now?",
+   "file": "person-03.mp3",
+   "ms": 5599
+  },
+  {
+   "who": "caller",
+   "text": "Actually, do you cover Stony Ford? That's where I am.",
+   "file": "person-04.mp3",
+   "ms": 3167
+  },
+  {
+   "who": "agent",
+   "text": "We cover Cedar Hollow, Milbrook and Stony Ford. For anywhere else, a person will tell you. Would you like to book a visit?",
+   "file": "person-05.mp3",
+   "ms": 6793
+  },
+  {
+   "who": "caller",
+   "text": "Okay. Look, can I just talk to a real person?",
+   "file": "person-06.mp3",
+   "ms": 2633
+  },
+  {
+   "who": "agent",
+   "text": "Of course. I'm putting you through to the office now.",
+   "file": "person-07.mp3",
+   "ms": 2633
+  }
+ ]
+}

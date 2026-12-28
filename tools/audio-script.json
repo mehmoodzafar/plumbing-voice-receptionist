@@ -1,0 +1,166 @@
+{
+ "night-burst": [
+  {
+   "who": "agent",
+   "text": "Pipwell Plumbing and Air, this is Robin, the automated assistant. How can I help?"
+  },
+  {
+   "who": "caller",
+   "text": "Hi, a pipe just burst under my kitchen sink and there's water everywhere!"
+  },
+  {
+   "who": "agent",
+   "text": "Okay, first things first. If you can reach it safely, turn off the main water valve. Stay away from any water near outlets. I'm alerting Luis, our on-call technician, right now. What's the street address?"
+  },
+  {
+   "who": "caller",
+   "text": "Okay, okay, it's off. I'm at 418 Larch Street.",
+   "say": "Okay, okay, it's off. I'm at four eighteen Larch Street."
+  },
+  {
+   "who": "agent",
+   "text": "And your name?"
+  },
+  {
+   "who": "caller",
+   "text": "Dana Whitfield."
+  },
+  {
+   "who": "agent",
+   "text": "Thanks, Dana. What's the best phone number for you?"
+  },
+  {
+   "who": "caller",
+   "text": "202 555 0143.",
+   "say": "two oh two, five five five, oh one four three."
+  },
+  {
+   "who": "agent",
+   "text": "Luis can be there tonight, 10 to 11 PM. Shall I book that?",
+   "say": "Luis can be there tonight, 10 to 11 P.M. Shall I book that?"
+  },
+  {
+   "who": "caller",
+   "text": "Yes, please."
+  },
+  {
+   "who": "agent",
+   "text": "Let me read that back. Burst pipe at 418 Larch Street. Luis comes tonight, 10 to 11 PM. The name is Dana Whitfield. The phone number is 2 0 2, 5 5 5, 0 1 4 3. Is that right?",
+   "say": "Let me read that back. Burst pipe at four eighteen Larch Street. Luis comes tonight, 10 to 11 P.M. The name is Dana Whitfield. The phone number is two oh two, five five five, oh one four three. Is that right?"
+  },
+  {
+   "who": "caller",
+   "text": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "text": "You're booked, tonight, 10 to 11 PM. Your job number is J 4 0 1. Luis has all of this already. Anything else?",
+   "say": "You're booked, tonight, 10 to 11 P.M. Your job number is J, four oh one. Luis has all of this already. Anything else?"
+  },
+  {
+   "who": "caller",
+   "text": "No, that's all. Thank you."
+  },
+  {
+   "who": "agent",
+   "text": "Thanks for calling Pipwell Plumbing and Air. Goodbye."
+  }
+ ],
+ "tune-up": [
+  {
+   "who": "agent",
+   "text": "Pipwell Plumbing and Air, this is Robin, the automated assistant. How can I help?"
+  },
+  {
+   "who": "caller",
+   "text": "Hi, I'd like to get my AC tuned up before summer. How much is that?"
+  },
+  {
+   "who": "agent",
+   "text": "A tune-up is 129 dollars, for heating or cooling. The next openings are Wednesday, April 21, 8 to 10 AM, or Thursday, April 22, 10 AM to noon. Which suits you?",
+   "say": "A tune-up is a hundred and twenty nine dollars, for heating or cooling. The next openings are Wednesday, April 21, 8 to 10 A.M., or Thursday, April 22, 10 A.M. to noon. Which suits you?"
+  },
+  {
+   "who": "caller",
+   "text": "The first one works."
+  },
+  {
+   "who": "agent",
+   "text": "What's the street address?"
+  },
+  {
+   "who": "caller",
+   "text": "27 Birch Hill Road, in Milbrook.",
+   "say": "twenty seven Birch Hill Road, in Milbrook."
+  },
+  {
+   "who": "agent",
+   "text": "And your name?"
+  },
+  {
+   "who": "caller",
+   "text": "Marcus Lee."
+  },
+  {
+   "who": "agent",
+   "text": "Thanks, Marcus. What's the best phone number for you?"
+  },
+  {
+   "who": "caller",
+   "text": "202 555 0119.",
+   "say": "two oh two, five five five, oh one one nine."
+  },
+  {
+   "who": "agent",
+   "text": "Let me read that back. AC tune-up at 27 Birch Hill Road, Milbrook. A technician comes tomorrow, April 21, 8 to 10 AM. The name is Marcus Lee. The phone number is 2 0 2, 5 5 5, 0 1 1 9. Is that right?",
+   "say": "Let me read that back. AC tune-up at twenty seven Birch Hill Road, Milbrook. A technician comes tomorrow, April 21, 8 to 10 A.M. The name is Marcus Lee. The phone number is two oh two, five five five, oh one one nine. Is that right?"
+  },
+  {
+   "who": "caller",
+   "text": "Yes."
+  },
+  {
+   "who": "agent",
+   "text": "You're booked, tomorrow, April 21, 8 to 10 AM. Your job number is J 4 0 1. Anything else?",
+   "say": "You're booked, tomorrow, April 21, 8 to 10 A.M. Your job number is J, four oh one. Anything else?"
+  },
+  {
+   "who": "caller",
+   "text": "That's everything, thanks."
+  },
+  {
+   "who": "agent",
+   "text": "Thanks for calling Pipwell Plumbing and Air. Goodbye."
+  }
+ ],
+ "person": [
+  {
+   "who": "agent",
+   "text": "Pipwell Plumbing and Air, this is Robin, the automated assistant. How can I help?"
+  },
+  {
+   "who": "caller",
+   "text": "Hi. My water heater is about fifteen years old. How much would you charge to replace it?"
+  },
+  {
+   "who": "agent",
+   "text": "I don't have that price, so I won't guess. A person will tell you. Shall I put you through to a person now?"
+  },
+  {
+   "who": "caller",
+   "text": "Actually, do you cover Stony Ford? That's where I am."
+  },
+  {
+   "who": "agent",
+   "text": "We cover Cedar Hollow, Milbrook and Stony Ford. For anywhere else, a person will tell you. Would you like to book a visit?"
+  },
+  {
+   "who": "caller",
+   "text": "Okay. Look, can I just talk to a real person?"
+  },
+  {
+   "who": "agent",
+   "text": "Of course. I'm putting you through to the office now."
+  }
+ ]
+}

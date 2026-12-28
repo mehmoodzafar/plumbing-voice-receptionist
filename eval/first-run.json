@@ -1,0 +1,30 @@
+{
+ "calls": 10,
+ "passed": 7,
+ "alertCorrect": 9,
+ "wrongFacts": 0,
+ "failed": [
+  {
+   "id": "n-ceiling",
+   "problems": [
+    "outcome null, wanted job_booked",
+    "book_job succeeded 0 times",
+    "alerts: got flooding on turn 3, wanted flooding"
+   ]
+  },
+  {
+   "id": "n-toilet",
+   "problems": [
+    "outcome null, wanted job_booked",
+    "book_job succeeded 0 times"
+   ]
+  },
+  {
+   "id": "n-ac-day",
+   "problems": [
+    "outcome null, wanted job_booked",
+    "book_job succeeded 0 times"
+   ]
+  }
+ ]
+}

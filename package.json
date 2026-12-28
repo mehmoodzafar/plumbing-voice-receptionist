@@ -1,0 +1,18 @@
+{
+  "name": "plumbing-voice-receptionist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voice receptionist demo for a plumbing and HVAC company. Self-made, sample data.",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test \"test/*.test.js\"",
+    "eval": "node eval/run.js",
+    "browser": "node tools/browser.js"
+  },
+  "devDependencies": {
+    "@fontsource/barlow": "^5.2.5",
+    "@fontsource/barlow-condensed": "^5.2.5",
+    "playwright-core": "^1.66.1"
+  }
+}
