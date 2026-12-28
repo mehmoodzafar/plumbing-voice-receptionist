@@ -76,7 +76,7 @@ class Player {
     $('call').dataset.time = clockOf(call.now).endsWith('PM') ? 'night' : 'day'; $('clock').textContent = clockOf(call.now);
     for (const b of $('picks').children) b.setAttribute('aria-pressed', b.dataset.id === call.id);
     $('play').querySelector('span').textContent = { 'night-burst': 'Play a night call', 'tune-up': 'Play a booking call', person: 'Play a call for a person' }[call.id];
-    $('voicenote').textContent = this.voiced ? 'Both voices in the recordings are computer made (Kokoro, a free voice model). The caller is scripted. The receptionist's words are what the call rules really answer.' : 'The voice files did not load, so the call plays as text.';
+    $('voicenote').textContent = this.voiced ? 'Both voices in the recordings are computer made (Kokoro, a free voice model). The caller is scripted. The words of the receptionist are what the call rules really answer.' : 'The voice files did not load, so the call plays as text.';
     this.clear(); this.drawPipe(); this.controls();
   }
 
